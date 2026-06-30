@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explorador de Películas</title>
+
+    <!-- Icono de la pestaña (emoji de cine) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+
+    <!-- Archivos CSS que dan estilo a la página -->
+    <link rel="stylesheet" href="styles/base.css" />      <!-- Estilos básicos (colores, fuente, etc.) -->
+    <link rel="stylesheet" href="styles/peliculas.css" />  <!-- Estilos de esta página -->
+  </head>
+  <body>
+    <!-- ============================================================
+         BARRA DE NAVEGACIÓN (parte de arriba)
+         ============================================================ -->
+    <nav class="pel-nav">
+      <!-- Título del sitio -->
+      <span class="pel-nav-titulo">🎬 Explorador de Películas</span>
+
+      <!-- Botón para volver a la página de inicio -->
+      <a href="index.html" class="pel-nav-volver">
+        <!-- Icono de flecha hacia la izquierda -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+        </svg>
+        Inicio
+      </a>
+    </nav>
+
+    <!-- ============================================================
+         CONTENIDO PRINCIPAL
+         ============================================================ -->
+    <main class="pel-contenido">
+
+      <!-- --- Cuadro de búsqueda --- -->
+      <!-- Aquí el usuario escribe el nombre de una película -->
+      <div class="pel-busqueda">
+        <input
+          type="text"
+          id="busquedaInput"
+          placeholder="Busca una película… ej: Inception, Avatar, Star Wars"
+          autocomplete="off"
+        />
+      </div>
+
+      <!-- --- Rueda de carga (spinner) --- -->
+      <!-- Aparece mientras se buscan películas en TMDb -->
+      <div class="cargando" id="cargando">
+        <div class="rueda"></div>
+      </div>
+
+      <!-- --- Texto de estado --- -->
+      <!-- Muestra mensajes como "3 resultados para Inception" o "No se encontraron resultados" -->
+      <p class="pel-estado" id="estado">Escribe el nombre de una película para empezar</p>
+
+      <!-- --- Cuadrícula de películas --- -->
+      <!-- Aquí se dibujan las tarjetas con los pósters de las películas -->
+      <div class="pel-grid" id="grilla"></div>
+    </main>
+
+    <!-- ============================================================
+         MODAL (ventana emergente con detalle de la película)
+         ============================================================ -->
+    <!-- Este div se oculta/muestra con JavaScript al hacer clic en una tarjeta -->
+    <div class="modal" id="modal">
+      <div class="modal-cuerpo" id="modalCuerpo"></div>
+    </div>
+
+    <!-- Archivo JavaScript que hace funcionar la página -->
+    <script type="module" src="scripts/peliculas.js"></script>
+  </body>
+</html>

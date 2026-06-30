@@ -1,0 +1,109 @@
+/* ============================================================
+   home.css — Estilos de la página de inicio (portada)
+   ============================================================ */
+
+/* ---- Portada: sección principal de inicio ---- */
+.portada {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+
+  text-align: center;
+}
+
+/* Degradados de fondo decorativos */
+.portada::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(30, 58, 95, 0.6) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 50%, rgba(240, 192, 64, 0.15) 0%, transparent 60%);
+  z-index: 0;
+}
+
+.portada-contenido {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---- Título principal con animación de entrada ---- */
+.portada-titulo {
+  margin-bottom: 0.5rem;
+
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+
+  opacity: 0;
+  transform: translateY(30px);
+  animation: aparecer 1s ease forwards;
+}
+
+.portada-titulo span {
+  background: linear-gradient(135deg, var(--acento), #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ---- Subtítulo ---- */
+.portada-subtitulo {
+  margin-bottom: 2.5rem;
+
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  color: var(--texto-secundario);
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: aparecer 1s ease 0.3s forwards;
+}
+
+/* ---- Botón "Comenzar" ---- */
+.portada-boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 2.5rem;
+
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--primario);
+
+  background: linear-gradient(135deg, var(--acento), #f59e0b);
+  border-radius: 50px;
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: aparecer 1s ease 0.6s forwards;
+  transition: transform var(--transicion), box-shadow var(--transicion);
+}
+
+.portada-boton:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 12px 40px rgba(240, 192, 64, 0.35);
+}
+
+.portada-boton svg {
+  width: 22px;
+  height: 22px;
+  transition: transform var(--transicion);
+}
+
+.portada-boton:hover svg {
+  transform: translateX(4px);
+}
+
+/* ---- Animación: aparece desde abajo ---- */
+@keyframes aparecer {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

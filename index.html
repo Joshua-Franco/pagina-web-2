@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explorador de Películas</title>
+
+    <!-- Icono que aparece en la pestaña del navegador (emoji de claqueta) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+
+    <!-- Archivos CSS que dan estilo a la página -->
+    <link rel="stylesheet" href="styles/base.css" />  <!-- Estilos básicos (colores, fuente, etc.) -->
+    <link rel="stylesheet" href="styles/home.css" />  <!-- Estilos de la página de inicio -->
+  </head>
+  <body>
+    <!-- ============================================================
+         PORTADA (pantalla principal de inicio)
+         ============================================================ -->
+    <section class="portada">
+
+      <!-- Capa con el título, subtítulo y botón -->
+      <div class="portada-contenido">
+
+        <!-- Título principal: "Explorador de Películas" -->
+        <!-- La palabra "Explorador" tiene color amarillo gracias a CSS -->
+        <h1 class="portada-titulo">
+          <span>Explorador</span> de Películas
+        </h1>
+
+        <!-- Subtítulo que explica de qué trata la página -->
+        <p class="portada-subtitulo">
+          Busca y descubre información de tus películas favoritas
+        </p>
+
+        <!-- Botón que lleva a la página de búsqueda -->
+        <a href="peliculas.html" class="portada-boton">
+          Comenzar
+
+          <!-- Flecha hacia la derecha (icono SVG) -->
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+  </body>
+</html>

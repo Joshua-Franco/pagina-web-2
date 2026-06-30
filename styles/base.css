@@ -1,0 +1,50 @@
+/* ============================================================
+   base.css — Estilos base y variables globales
+   ============================================================ */
+
+/* ---- Reset básico ---- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---- Paleta de colores y variables ---- */
+:root {
+  --primario: #1e3a5f;        /* Azul oscuro principal */
+  --primario-claro: #2d5a8e;  /* Azul más claro */
+  --acento: #f0c040;         /* Amarillo dorado (acento) */
+  --fondo-oscuro: #0f172a;    /* Fondo oscuro de toda la página */
+  --fondo-tarjeta: #1e293b;   /* Fondo de las tarjetas */
+  --texto: #f1f5f9;           /* Color del texto principal */
+  --texto-secundario: #94a3b8;/* Color del texto secundario */
+  --radio-borde: 12px;        /* Esquinas redondeadas */
+  --transicion: 0.3s ease;    /* Velocidad de animaciones */
+}
+
+/* ---- Body ---- */
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--fondo-oscuro);
+  color: var(--texto);
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* ---- Elementos base ---- */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+input {
+  font-family: inherit;
+}
